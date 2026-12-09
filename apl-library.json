@@ -1,20 +1,20 @@
 {
-  "name": "pook",
-  "package": "pook",
-  "version": "1.0.0",
-  "title": "مكتبة pook — مكتبة pook للغة APL للغة APL",
-  "description": "مكتبة pook للغة APL. كلمات عربية للغة APL تلف حزمة pook.",
-  "entry": "pook_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pook"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pook"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pook"
+ "name": "pook",
+ "package": "pook",
+ "version": "1.0.0",
+ "title": "مكتبة pook للغة APL",
+ "description": "مكتبة pook للغة APL. كلمات عربية للغة APL تلف حزمة pook.",
+ "entry": "pook_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pook"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pook"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pook"
 }
