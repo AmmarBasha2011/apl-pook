@@ -3,7 +3,7 @@
  "package": "pook",
  "version": "1.0.0",
  "title": "مكتبة pook للغة APL",
- "description": "مكتبة pook للغة APL. كلمات عربية للغة APL تلف حزمة pook.",
+ "description": "محاكاة طلبات HTTP واختبارها بأسماء عربية: التوقّعات والتحقق والمهلة.",
  "entry": "pook_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
